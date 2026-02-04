@@ -1,0 +1,15 @@
+# --- Data ---
+# This ignores all the data folder.
+data/
+
+# --- Python System ---
+__pycache__/
+
+.ipynb_checkpoints/
+
+# --- Environment ---
+venv/
+.env
+
+# Ignore the summary table 
+user_summary_model_ready.csv
